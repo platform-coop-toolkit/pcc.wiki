@@ -1,5 +1,3 @@
-# Data Structure
-
 ## Post Types
 
 ### Page
