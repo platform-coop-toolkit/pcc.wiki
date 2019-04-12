@@ -4,13 +4,14 @@
 
 - Title
 - Content
+- Excerpt
 
 ### Blog
 
 - Title
-- Excerpt
 - Tag
 - (Featured Image)
+- Content
 
 ### News (External)
 
@@ -44,6 +45,9 @@
 - Title
 - Excerpt
 - Content
+* Video
+* Author
+* description
 - Industry
 - Member Type
 - (City)
@@ -65,6 +69,7 @@
 - City
 - Locality
 - Country
+- Cost
 
 ### Person
 
@@ -72,14 +77,13 @@
 - Last Name
 - Title
 - Organization
-- Role
+- Role (what is the difference between this and title?)
 - Topics
 - Image
 
 ### Job
 
 - Title
-- Type
 - Full/Part Time
 - Industry
 - Organization
@@ -88,6 +92,9 @@
 - Country
 - Excerpt
 - Content
+* Job description
+* How to apply
+* About the organization
 - Deadline
 
 ## Taxonomies
