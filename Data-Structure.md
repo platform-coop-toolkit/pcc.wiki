@@ -44,10 +44,7 @@
 
 - Title
 - Excerpt
-- Content
-> Video
-> Author
-> description
+- Content (Video, Author, description)
 - Industry
 - Member Type
 - (City)
@@ -91,10 +88,7 @@
 - Locality
 - Country
 - Excerpt
-- Content
-> Job description
-> How to apply
-> About the organization
+- Content (Job description, How to apply, About the organization)
 - Deadline
 
 ## Taxonomies
