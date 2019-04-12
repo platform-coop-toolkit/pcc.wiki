@@ -45,9 +45,9 @@
 - Title
 - Excerpt
 - Content
--- Video
--- Author
--- description
+> Video
+> Author
+> description
 - Industry
 - Member Type
 - (City)
@@ -92,9 +92,9 @@
 - Country
 - Excerpt
 - Content
--- Job description
--- How to apply
--- About the organization
+> Job description
+> How to apply
+> About the organization
 - Deadline
 
 ## Taxonomies
