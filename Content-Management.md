@@ -12,6 +12,7 @@ This is content seen under "Community Voices > Community Stories".
 2. The following information is required for each story:
    * Title: A descriptive title for the story, or the organization name and the storyteller's name. Shown in the Story listing, and when viewing individual stories.
    * Quote (body text): An interesting quote from the video, or a description of the video content. Shown when viewing individual stories.
+   * Featured Image: An image to represent the story. Works best if the image is about twice tall than it is wide. Shown in the Story listing, and when viewing individual stories.
    * Story Video Link: A link to the Youtube video for this story. Shown when viewing individual stories.
    * Storyteller: The person who is telling the story. If the person does not appear in the list, you can add them by going to the Wordpress dashboard, then to **People**, then **Add new**. Used when viewing individual stories.
    * Organization: The organization(s) of interest in the story. If the organization does not appear in the list, add them by going to the Wordpress dashboard, then to **Stories**, then **Organizations**. Used for filtering stories, and shown when viewing the stories list and viewing individual stories.
