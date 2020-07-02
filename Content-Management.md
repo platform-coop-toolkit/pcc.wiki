@@ -20,6 +20,10 @@ This is content seen under "Community Voices > Community Stories".
    * Sector: The sector(s) of interest in the story. If the sector does not appear in the list, add them by going to the Wordpress dashboard, then to **Stories**, then **Sectors**. Used for filtering stories, and shown when viewing individual stories.
 3. After completing / editing the information, select **Publish** (or **Update** if editing an existing story) to finish.
 
+### Change the Text for the Stories List
+
+To change the title or description seen at the top of the Stories List page, go to the Wordpress dashboard, then to **Pages**, then **All Pages**, and then "Community Stories".
+
 ## Events
 
 ## People
