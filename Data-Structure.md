@@ -43,14 +43,13 @@
 ### Community Story
 
 - Title
-- Excerpt
-- Content (Video, Author, description)
-- Industry
-- Member Type
-- (City)
-- Locality
-- Country
-- (Featured Image)
+- Text content (quote from video)
+- Video link
+- Featured image
+- Organization
+- Region 
+- Sector
+- Storyteller
 
 ### Event
 
@@ -97,3 +96,6 @@
 - Type
 - Organization
 - Country
+- Region (for Stories)
+- Organization (for Stories)
+- Sector (for Stories)
