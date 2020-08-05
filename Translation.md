@@ -17,6 +17,8 @@ Some blog posts have already been added which are in languages other than Englis
 
 ![Screenshot of quick edit interface.](https://files.inclusivedesign.ca/s/Nz47je7Wf5nzkZ8/preview)
 
+In order to link existing blog posts in different languages, open one post for editing. You can then type the title of the post's translation in the field next to the corresponding language to search for the post and assign it as a translation. 
+
 ## Menus
 
 See [instructions from the Resource Library](https://github.com/platform-coop-toolkit/coop-library/wiki/Translation#menus) and [documentation from the translation plugin](https://polylang.pro/doc/create-menus/).
