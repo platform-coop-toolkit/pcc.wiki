@@ -1,4 +1,4 @@
-_General documentation for [Polylang](https://polylang.pro), which we use for multilingual content, can be found here: https://polylang.pro/doc/)_
+_General documentation for [Polylang](https://polylang.pro), which we use for multilingual content, can be [found here](https://polylang.pro/doc/)._
 
 Website content — pages, posts, and menus — must be translated or synchronized into the site's different languages. The approach for different types of content differs slightly, but the general rule is:
 
