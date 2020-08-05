@@ -11,6 +11,12 @@ To add a translated version of a page, follow these steps:
 5. Use the [Google sheet of translations](https://docs.google.com/spreadsheets/d/1EYLhVwczLZ2bcs6H_iERhMZsVqcqsHjk-IBkGKwn9a0/edit#gid=0) to replace the content in the newly-created translation. You may also need to update links to point to translated versions of other pages (for example, "How Platform Co-ops can Benefit You" is linked from the home page.
 6. Click "Publish" once you have replaced all content in the page.
 
+## Blogs
+
+Some blog posts have already been added which are in languages other than English. The languages for these blog posts should be set to the appropriate language in the translation system. To do this, click "Quick Edit" next to a post in the posts list, then change the language from English to the blog post's actual language, then click "Update".
+
+![Screenshot of quick edit interface.](https://files.inclusivedesign.ca/s/Nz47je7Wf5nzkZ8/preview)
+
 ## Menus
 
 See [instructions from the Resource Library](https://github.com/platform-coop-toolkit/coop-library/wiki/Translation#menus) and [documentation from the translation plugin](https://polylang.pro/doc/create-menus/).
