@@ -1,3 +1,18 @@
+Website content — pages, posts, and menus — must be translated or synchronized into the site's different languages. The approach for different types of content differs slightly, but the general rule is:
+
+If you don't translate or synchronize a page, post, or menu into a language, this item will not be shown to visitors who access the library in that language.
+
+Some content types will be shown in all languages even if they are not translated. For example, the Community Stories page lists all community stories no matter which language you are viewing the site in (see: https://platform.coop/fr/voices/stories/). The assumption is that the descriptions/quotes for community stories will not be translated into all 21 languages. This is the case for the following content types:
+
+- People
+- Events
+- Community Stories
+- Projects
+
+If it's desirable to translate all of these content types in the future, this functionality can be revisited.
+
+The translation and synchronization workflow for each content type is described below.
+
 ## Pages
 
 [View video](https://files.inclusivedesign.ca/s/FFJscxDSSDsWJ9F)
