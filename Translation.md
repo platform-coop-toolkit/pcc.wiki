@@ -24,3 +24,9 @@ In order to link existing blog posts in different languages, open one post for e
 ## Menus
 
 See [instructions from the Resource Library](https://github.com/platform-coop-toolkit/coop-library/wiki/Translation#menus) and [documentation from the translation plugin](https://polylang.pro/doc/create-menus/).
+
+## Enabling Languages
+
+Once content has been added for a given language, you can enable it for visitors of the site by updating the "Localization" settings screen on the site dashboard:
+
+![Screenshot of localization settings page.](https://files.inclusivedesign.ca/s/x6ipgqjWJSsotPB/preview)
